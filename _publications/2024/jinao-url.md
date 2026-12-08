@@ -3,6 +3,7 @@ title:          "URL-SemCom: An Alert Identification Model Based on URL Semantic
 date:           2024-11-28 00:01:00 +0800
 selected:       true
 pub:            "2024 International Conference on Networking, Sensing and Control (ICNSC)"
+venue:          "ICNSC '24"
 pub_date:       "2024"
 
 abstract: >-
@@ -18,5 +19,5 @@ authors:
   - Chenwei Yang
   - Yang Liu
 links:
-  Paper: https://ieeexplore.ieee.org/abstract/document/10760169/
+  Paper: https://ieeexplore.ieee.org/document/10760169
 ---

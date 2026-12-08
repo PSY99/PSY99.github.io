@@ -3,6 +3,7 @@ title:          "MuSAR: Multi-Step Attack Reconstruction from Lightweight Securi
 date:           2025-11-03 00:01:00 +0800
 selected:       true
 pub:            "The 28th International Symposium on Research in Attacks, Intrusions and Defenses (RAID 2025)"
+venue:          "RAID '25"
 pub_date:       "2025"
 
 abstract: >-

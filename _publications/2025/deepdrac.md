@@ -3,6 +3,7 @@ title:          "DeepDRAC: Disposition Recommendation for Alert Clusters Based o
 date:           2025-06-16 00:01:00 +0800
 selected:       true
 pub:            "IEEE Transactions on Information Forensics and Security"
+venue:          "IEEE TIFS"
 pub_date:       "2025"
 
 abstract: >-
@@ -18,7 +19,7 @@ authors:
   - Yadong Zhou
   - Ting Liu
 links:
-  Paper: https://ieeexplore.ieee.org/abstract/document/10760169/
+  Paper: https://ieeexplore.ieee.org/document/11037486
   Appendix: https://github.com/Gaofei-Ruan/DEEPDRAC-Appendix
   Code: https://github.com/PSY99/DeepDRAC
 ---

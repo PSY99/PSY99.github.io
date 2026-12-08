@@ -1,29 +1,37 @@
-<nav class="navbar navbar-expand-sm navbar-light bg-light fixed-top mb-5 shadow-sm">
-    <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <a class="navbar-brand" href="{% if page.lang == 'zh-CN' %}{{ '/zh/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}"><span lang="en">Homepage</span></a>
-        <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="{% if page.lang == 'zh-CN' %}切换导航{% else %}Toggle navigation{% endif %}">
-            <i class="fas fa-map"></i> {% if page.lang == 'zh-CN' %}菜单{% else %}Menu{% endif %}
+{% assign localized_profile = site.data.profile %}
+{% if page.lang == 'zh-CN' %}{% assign localized_profile = site.data.profile_zh %}{% endif %}
+{% assign navigation = site.data.navigation.pages %}
+{% if page.lang == 'zh-CN' %}{% assign navigation = site.data.navigation.pages_zh %}{% endif %}
+<header class="site-header">
+    <div class="site-container nav-inner">
+        <a class="nav-brand" href="{% if page.lang == 'zh-CN' %}{{ '/zh/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
+            {{ localized_profile.navbar_name | default: localized_profile.primary_name }}
+        </a>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="{% if page.lang == 'zh-CN' %}切换导航{% else %}Toggle navigation{% endif %}">
+            <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+            <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
 
-        <div class="collapse navbar-collapse" id="navbarResponsive">
-            <ul class="navbar-nav ml-auto">
-                {% assign navigation = site.data.navigation.pages %}
-                {% if page.lang == 'zh-CN' %}{% assign navigation = site.data.navigation.pages_zh %}{% endif %}
-                {% for item in navigation %}
-                <li class="nav-item {% if item.key == page.navbar_title %}active{% endif %}">
-                    <a class="nav-link" href="{{ item.url | relative_url }}">{{ item.name }}</a>
-                </li>
-                {% endfor %}
-                {% if page.alternate_en and page.alternate_zh %}
-                <li class="nav-item">
-                    {% if page.lang == 'zh-CN' %}
-                    <a class="nav-link" lang="en" hreflang="en" href="{{ page.alternate_en | relative_url }}">English</a>
-                    {% else %}
-                    <a class="nav-link" lang="zh-CN" hreflang="zh-CN" href="{{ page.alternate_zh | relative_url }}">中文</a>
-                    {% endif %}
-                </li>
-                {% endif %}
-            </ul>
-        </div>
+        <nav id="nav-menu" class="nav-menu" aria-label="{% if page.lang == 'zh-CN' %}主导航{% else %}Primary navigation{% endif %}">
+            {% for item in navigation %}
+            <a class="nav-link{% if item.key == page.navbar_title %} is-active{% endif %}" href="{{ item.url | relative_url }}"{% if item.key == page.navbar_title %} aria-current="page"{% endif %}>{{ item.name }}</a>
+            {% endfor %}
+
+            {% if page.alternate_en and page.alternate_zh %}
+            <span class="nav-divider" aria-hidden="true"></span>
+            {% if page.lang == 'zh-CN' %}
+            <a class="nav-lang" lang="en" hreflang="en" href="{{ page.alternate_en | relative_url }}">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span>English</span>
+            </a>
+            {% else %}
+            <a class="nav-lang" lang="zh-CN" hreflang="zh-CN" href="{{ page.alternate_zh | relative_url }}">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span>中文</span>
+            </a>
+            {% endif %}
+            {% endif %}
+        </nav>
     </div>
-</nav>
+</header>

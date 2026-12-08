@@ -1,34 +1,53 @@
 {% assign localized_profile = site.data.profile %}
 {% if page.lang == 'zh-CN' %}{% assign localized_profile = site.data.profile_zh %}{% endif %}
-<div class="background-grid">
-    <section class="background-panel" aria-labelledby="background-title">
-        <h2 id="background-title" class="section-title">{% if page.lang == 'zh-CN' %}教育与工作经历{% else %}Education & Experience{% endif %}</h2>
-        {% assign background = localized_profile.experience | concat: localized_profile.education %}
-        <ol class="career-list">
-            {% for item in background %}
-            <li class="career-item">
-                {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="" class="career-logo">{% endif %}
-                <div class="career-content">
-                    <h3>{{ item.name }}</h3>
-                    <div class="career-position">{{ item.position }}</div>
-                    {% if item.dept %}<div class="career-position">{{ item.dept }}</div>{% endif %}
-                    <div class="career-date">{{ item.date }}</div>
+{% assign background = localized_profile.experience | concat: localized_profile.education %}
+
+<section class="content-section" aria-labelledby="background-title">
+    <div class="section-header">
+        <h2 id="background-title" class="section-heading">
+            {% if page.lang == 'zh-CN' %}教育与研究经历{% else %}Education &amp; Experience{% endif %}
+        </h2>
+    </div>
+    <ol class="timeline-list">
+        {% for item in background %}
+        <li class="timeline-item">
+            <div class="timeline-logo-wrap">
+                {% if item.logo %}
+                <img src="{{ item.logo | relative_url }}" alt="" class="timeline-logo" width="28" height="28" loading="lazy" decoding="async">
+                {% endif %}
+            </div>
+            <div class="timeline-body">
+                <div class="timeline-top">
+                    <h3 class="timeline-org">{{ item.name }}</h3>
+                    <span class="timeline-date">{{ item.date }}</span>
                 </div>
-            </li>
-            {% endfor %}
-        </ol>
-    </section>
-    {% if localized_profile.awards %}
-    <section class="background-panel" aria-labelledby="awards-title">
-        <h2 id="awards-title" class="section-title">{% if page.lang == 'zh-CN' %}荣誉与奖励{% else %}Honors & Awards{% endif %}</h2>
-        <ul class="award-list">
-            {% for item in localized_profile.awards %}
-            <li{% if item.highlight %} class="award-highlight"{% endif %}>
-                <span class="award-year">{{ item.date }}</span>
-                <span>{{ item.name }}</span>
-            </li>
-            {% endfor %}
-        </ul>
-    </section>
-    {% endif %}
-</div>
+                <div class="timeline-role">{{ item.position }}</div>
+                {% if item.dept %}<div class="timeline-role">{{ item.dept }}</div>{% endif %}
+            </div>
+        </li>
+        {% endfor %}
+    </ol>
+</section>
+
+{% if localized_profile.awards %}
+<section class="content-section" aria-labelledby="awards-title">
+    <div class="section-header">
+        <h2 id="awards-title" class="section-heading">
+            {% if page.lang == 'zh-CN' %}荣誉与奖励{% else %}Honors &amp; Awards{% endif %}
+        </h2>
+    </div>
+    <ul class="award-list">
+        {% for item in localized_profile.awards %}
+        <li class="award-item{% if item.highlight %} is-highlight{% endif %}">
+            <span class="award-year">{{ item.date }}</span>
+            <span class="award-name">
+                {{ item.name }}
+                {% if item.highlight %}
+                <span class="award-badge">{% if page.lang == 'zh-CN' %}最高等级{% else %}Top Honor{% endif %}</span>
+                {% endif %}
+            </span>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endif %}

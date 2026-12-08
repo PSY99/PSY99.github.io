@@ -1,16 +1,14 @@
-<footer class="footer">
-    <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <div class="row my-3">
-            <div class="col-6">
-                <div class="text-muted">
-                    <i>{% if page.lang == 'zh-CN' %}更新于：{{ "now" | date: "%Y 年 %m 月" }}{% else %}Last updated: {{ "now" | date: "%b %Y" }}{% endif %}</i>
-                </div>
-            </div>
-            <div class="col-6">
-                <div class="text-right text-muted">
-                    {{ site.data.display.footer_text }}
-                </div>
-            </div>
-        </div>
+{% assign localized_profile = site.data.profile %}
+{% if page.lang == 'zh-CN' %}{% assign localized_profile = site.data.profile_zh %}{% endif %}
+<footer class="site-footer">
+    <div class="site-container footer-inner">
+        <span class="footer-copy">&copy; {{ "now" | date: "%Y" }} {{ localized_profile.primary_name }}</span>
+        <span class="footer-updated">
+            {% if page.lang == 'zh-CN' %}
+            更新于 {{ "now" | date: "%Y 年 %m 月" }}
+            {% else %}
+            Last updated {{ "now" | date: "%b %Y" }}
+            {% endif %}
+        </span>
     </div>
 </footer>

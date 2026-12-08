@@ -1,19 +1,18 @@
 # Homepage fonts
 
-Both languages use Noto Sans SC, hosted locally as WOFF2 subsets at weights
-400 and 600. Latin and Chinese glyphs come from the same family. Icons and
-mathematical notation retain their specialized fonts.
+- **Headings & brand**: [Newsreader](https://github.com/productiontype/Newsreader) variable Latin WOFF2 (regular & italic, `opsz` 6–72, `wght` 200–800)
+- **Body & UI**: [Inter](https://github.com/rsms/inter) variable Latin WOFF2 (regular & italic, `wght` 100–900)
+- **Chinese fallback**: [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) v41 WOFF2 subsets at weights 400 and 600, scoped via CSS `unicode-range` to CJK codepoints so Latin glyphs always render in Newsreader or Inter.
 
-The SIL Open Font License is included in OFL-NotoSansSC.txt.
+All fonts are licensed under the SIL Open Font License 1.1 (`OFL-Inter.txt`, `OFL-Newsreader.txt`, and `OFL-NotoSansSC.txt`).
 
-Official source files (Google Fonts Noto Sans SC v41):
+Official Noto Sans SC TTF sources (used by `scripts/build_fonts.py`):
 
 - Regular: https://fonts.gstatic.com/s/notosanssc/v41/k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaG9_FnYw.ttf
 - Semibold: https://fonts.gstatic.com/s/notosanssc/v41/k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaGwHCnYw.ttf
-- License: https://github.com/google/fonts/blob/main/ofl/notosanssc/OFL.txt
 
-After adding Chinese text, run `scripts/build_fonts.py` with these two downloaded
-TTFs and commit the rebuilt WOFF2 files. The script includes Latin characters
-and the website's current text. Uncovered characters fall back to the configured
-system Chinese fonts and remain readable. Install `fonttools` and `brotli` to
-rebuild; visitors and GitHub Pages need neither dependency.
+After adding new Chinese text, rebuild the CJK subsets with `fonttools` and `brotli` installed:
+
+```bash
+python scripts/build_fonts.py regular.ttf semibold.ttf
+```

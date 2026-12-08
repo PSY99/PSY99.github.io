@@ -3,6 +3,7 @@ title:          "Active-Passive-Combined Anomaly Detection in Electricity-Carbon
 date:           2024-11-28 00:01:00 +0800
 selected:       true
 pub:            "2024 International Conference on Networking, Sensing and Control (ICNSC)"
+venue:          "ICNSC '24"
 pub_date:       "2024"
 
 abstract: >-

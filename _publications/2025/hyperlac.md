@@ -3,6 +3,7 @@ title:          "HyperLAC: Hypergraph-based Large-scale Alert Classification wit
 date:           2025-10-25 00:01:00 +0800
 selected:       true
 pub:            "Knowledge-Based Systems"
+venue:          "KBS"
 pub_date:       "2025"
 
 abstract: >-
