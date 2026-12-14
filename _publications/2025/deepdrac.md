@@ -4,6 +4,7 @@ date:           2025-06-16 00:01:00 +0800
 selected:       true
 pub:            "IEEE Transactions on Information Forensics and Security"
 venue:          "IEEE TIFS"
+ranking:        "CCF-A"
 pub_date:       "2025"
 
 abstract: >-

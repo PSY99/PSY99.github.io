@@ -21,7 +21,7 @@ def main():
                     "_publications/**/*.md", "*.html", "zh/*.html"):
         for path in ROOT.glob(pattern):
             for ch in path.read_text(encoding="utf-8"):
-                if ord(ch) >= 0x3000:
+                if '\u3000' <= ch <= '\u303f' or '\u4e00' <= ch <= '\u9fff' or '\uff00' <= ch <= '\uffef':
                     characters.add(ord(ch))
     for weight, source in zip((400, 600), sys.argv[1:]):
         font = TTFont(source)

@@ -1,6 +1,5 @@
 primary_name: "Zian Luo"
 secondary_name: "罗子安"
-navbar_name: "Zian Luo"
 
 positions:
 - name: Ph.D. Student at Xi'an Jiaotong University
@@ -13,21 +12,15 @@ gscholar: 1L7QDA0AAAAJ
 github: PSY99
 orcid: 0009-0003-5057-7764
 
-research_interests:
-- Log Analysis
-- Multi-Source Log Correlation
-- Security Event Extraction
-- Automated Vulnerability Mining
-
 short_bio: >-
   <p>
-    I'm Zian Luo, a fourth-year Ph.D. student at Xi'an Jiaotong University, where I am a member of the MOE KLINNS Lab under the supervision of <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Prof. Yang Liu</a> and <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Prof. Ting Liu</a>. I received my B.S. degree in Automation from Xi'an Jiaotong University in 2023. Since August 2026, I have also been a Research Assistant at The University of Hong Kong, advised by <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a>.
+    I'm Zian Luo, a fourth-year Ph.D. student in the MOE KLINNS Lab at Xi'an Jiaotong University, advised by <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Prof. Yang Liu</a> and <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Prof. Ting Liu</a>. I earned my B.S. in Automation with a minor in Economics at Xi'an Jiaotong University in 2023. Since August 2026, I have also been a research assistant at The University of Hong Kong, advised by <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a>.
   </p>
   <p>
     My research focuses on log analysis and vulnerability discovery, with an emphasis on multi-source log correlation, security event extraction, and automated vulnerability mining.
   </p>
 
-portrait_url: /assets/images/photos/avatar.jpg
+portrait_url: /assets/images/photos/zian-luo.jpg
 
 education:
 - name: Xi'an Jiaotong University
@@ -39,6 +32,9 @@ education:
   logo: /assets/images/badges/xjtu.png
   position: B.S. in Automation
   date: Sep 2019 – Jul 2023
+- name: Xi'an Jiaotong University
+  position: Bachelor's Degree in Economics (Minor)
+  date: Sep 2021 – Jul 2023
 
 experience:
 - name: The University of Hong Kong
@@ -46,13 +42,38 @@ experience:
   position: Research Assistant
   date: Aug 2026 – Present
 
+services:
+- Reviewer for Computers & Security
+- Sub-reviewer for USENIX Security and IEEE Internet of Things Journal (IoT-J)
+
+news:
+- date: "2026.11"
+  icon: 🚀
+  paper: copilot-or-culprit
+  text: We released our preprint
+  suffix: on arXiv.
+- date: "2026.10"
+  icon: 🎉
+  text: I received the Special-Class Academic Scholarship and was named an Outstanding Graduate Student at Xi'an Jiaotong University.
+- date: "2026.08"
+  icon: 🎓
+  text: I joined The University of Hong Kong as a research assistant under Prof. Hao Chen.
+- date: "2025.11"
+  icon: 📝
+  paper: musar
+  text: Our paper
+  label: MuSAR
+  suffix: appeared in the proceedings of RAID 2025.
+
 awards:
 - name: Special-Class Academic Scholarship, Xi'an Jiaotong University (University-level)
   date: "2026"
   highlight: true
+- name: Outstanding Graduate Student, Xi'an Jiaotong University
+  date: "2026"
 - name: Second Prize, 18th National Software Innovation Competition for College Students
   date: "2025"
-- name: Excellent Graduate Cadre of Xi'an Jiaotong University
+- name: Outstanding Graduating Student Leader, Xi'an Jiaotong University
   date: "2023"
 - name: Second Prize, 20th China Postgraduate Mathematical Contest in Modeling
   date: "2023"

@@ -1,0 +1,35 @@
+{% assign home = '/' %}
+{% if page.lang == 'zh-CN' %}{% assign home = '/zh/' %}{% endif %}
+<header class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="{% if page.lang == 'zh-CN' %}主导航{% else %}Primary navigation{% endif %}">
+        <a class="masthead__menu-item--lg" href="{{ home | relative_url }}">{% if page.lang == 'zh-CN' %}个人主页{% else %}Homepage{% endif %}</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="{% if page.lang == 'zh-CN' %}切换导航{% else %}Toggle navigation{% endif %}">
+          <span class="navicon"></span>
+        </button>
+        <ul id="nav-menu" class="visible-links">
+          {% assign profile = site.data.profile %}
+          {% if page.lang == 'zh-CN' %}{% assign profile = site.data.profile_zh %}{% endif %}
+          {% for link in site.data.navigation.main %}
+          {% assign section = link.url | remove: '#' %}
+          {% unless section == 'about-me' or section == 'publications' or profile[section].size > 0 %}{% continue %}{% endunless %}
+          <li class="masthead__menu-item">
+            <a href="{{ home | relative_url }}{{ link.url }}">{% if page.lang == 'zh-CN' %}{{ link.zh }}{% else %}{{ link.title }}{% endif %}</a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% if page.alternate_en and page.alternate_zh %}
+        {% if page.lang == 'zh-CN' %}
+        <a class="nav-lang" lang="en" hreflang="en" href="{{ page.alternate_en | relative_url }}">
+        {% else %}
+        <a class="nav-lang" lang="zh-CN" hreflang="zh-CN" href="{{ page.alternate_zh | relative_url }}">
+        {% endif %}
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          {% if page.lang == 'zh-CN' %}English{% else %}中文{% endif %}
+        </a>
+        {% endif %}
+      </nav>
+    </div>
+  </div>
+</header>

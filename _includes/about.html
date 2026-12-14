@@ -1,0 +1,26 @@
+{% assign profile = site.data.profile %}
+{% if page.lang == 'zh-CN' %}{% assign profile = site.data.profile_zh %}{% endif %}
+
+<h1 class="visually-hidden">{{ profile.primary_name }}</h1>
+{{ profile.short_bio }}
+
+{% if profile.news.size > 0 %}
+<h2 class="section-heading" id="news"><span aria-hidden="true">🔥</span> {% if page.lang == 'zh-CN' %}最新动态{% else %}News{% endif %}</h2>
+<ul class="news">
+  {% for entry in profile.news %}
+  <li>
+    <em>{{ entry.date }}</em>
+    <span aria-hidden="true">{{ entry.icon }}</span>
+    {{ entry.text | escape }}
+    {% if entry.paper %}
+      {% assign paper = site.publications | where: 'slug', entry.paper | first %}
+      {% capture title_link %}<a lang="en" href="{{ paper.links.Paper | escape }}" target="_blank" rel="noopener noreferrer">{{ entry.label | default: paper.title | escape }}</a>{% endcapture %}
+      {% if page.lang == 'zh-CN' %}《{{ title_link }}》{{ entry.suffix }}{% else %}“{{ title_link }}” {{ entry.suffix }}{% endif %}
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% include publications_list.html %}
+{% include widgets/experience_card.html %}

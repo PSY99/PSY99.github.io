@@ -1,48 +1,19 @@
-{%- assign authors = include.authors -%}
-{%- assign has_eq_contrib = false -%}
-{%- assign has_corresponding = false -%}
-
-{%- for _key in authors -%}
-    {%- assign last_char = _key | slice: -1, 1 -%}
-    {%- assign last_2chars = _key | slice: -2, 2 -%}
-    {%- if last_2chars == "*#" or last_2chars == "#*" -%}
-        {%- assign key = _key | replace: "#*", "" | replace: "*#", "" -%}
-        {%- assign mark = "*<sup>#</sup>" -%}
-        {%- assign has_eq_contrib = true -%}
-        {%- assign has_corresponding = true -%}
-    {%- elsif last_char == "*" -%}
-        {%- assign key = _key | split: "*" | first -%}
-        {%- assign mark = "*" -%}
-        {%- assign has_eq_contrib = true -%}
-    {%- elsif last_char == "#" -%}
-        {%- assign key = _key | split: "#" | first -%}
-        {%- assign mark = '<sup>#</sup>' -%}
-        {%- assign has_corresponding = true -%}
-    {%- else -%}
-        {%- assign key = _key -%}
-        {%- assign mark = "" -%}
-    {%- endif -%}
-
+{%- for author in include.authors -%}
+    {%- assign key = author | remove: '*' | remove: '#' -%}
     {%- assign info = site.data.authors[key] -%}
-    {%- if info['name'] -%}
-        {%- assign name = info['name'] -%}
-    {%- else -%}
-        {%- assign name = key -%}
+    {%- capture display_name -%}
+        {{- info.name | default: key | escape -}}
+        {%- if author contains '*' or author contains '#' -%}
+            <sup>{% if author contains '*' %}*{% endif %}{% if author contains '#' %}#{% endif %}</sup>
+        {%- endif -%}
+    {%- endcapture -%}
+    {%- if info.bold -%}
+        {%- assign display_name = display_name | prepend: '<strong class="author-self">' | append: '</strong>' -%}
     {%- endif -%}
-
-    {%- if info['bold'] == true -%}
-        {%- assign display_name = name | append: mark | prepend: '<strong class="author-self">' | append: "</strong>" -%}
+    {%- if info.url -%}
+        <a class="author-link" href="{{ info.url | escape }}" target="_blank" rel="noopener noreferrer">{{ display_name }}</a>
     {%- else -%}
-        {%- assign display_name = name | append: mark -%}
+        {{- display_name -}}
     {%- endif -%}
-
-    {%- if info['url'] -%}
-        <a class="author-link" target="_blank" rel="noopener noreferrer" href="{{ info['url'] }}">{{ display_name }}</a>{%- if forloop.index < authors.size -%}, {% endif -%}
-    {%- else -%}
-        <span>{{ display_name }}</span>{%- if forloop.index < authors.size -%}, {% endif -%}
-    {%- endif -%}
+    {%- unless forloop.last -%}, {% endunless -%}
 {%- endfor -%}
-
-{%- if has_eq_contrib or has_corresponding %}
-<span class="author-legend">({%- if has_eq_contrib -%}* <i>{% if page.lang == 'zh-CN' %}共同贡献{% else %}equal contribution{% endif %}</i>{%- endif -%}{%- if has_corresponding -%}{%- if has_eq_contrib -%}, {% endif -%}<sup>#</sup> <i>{% if page.lang == 'zh-CN' %}通讯作者{% else %}corresponding author{% endif %}</i>{%- endif -%})</span>
-{%- endif -%}

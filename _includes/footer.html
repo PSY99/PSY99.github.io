@@ -1,14 +1,5 @@
-{% assign localized_profile = site.data.profile %}
-{% if page.lang == 'zh-CN' %}{% assign localized_profile = site.data.profile_zh %}{% endif %}
 <footer class="site-footer">
-    <div class="site-container footer-inner">
-        <span class="footer-copy">&copy; {{ "now" | date: "%Y" }} {{ localized_profile.primary_name }}</span>
-        <span class="footer-updated">
-            {% if page.lang == 'zh-CN' %}
-            更新于 {{ "now" | date: "%Y 年 %m 月" }}
-            {% else %}
-            Last updated {{ "now" | date: "%b %Y" }}
-            {% endif %}
-        </span>
-    </div>
+  &copy; {{ site.time | date: "%Y" }} {% if page.lang == 'zh-CN' %}{{ site.data.profile_zh.primary_name }}{% else %}{{ site.data.profile.primary_name }}{% endif %}
+  · <a href="https://github.com/RayeRen/acad-homepage.github.io">AcadHomepage</a>
+  · {% if page.lang == 'zh-CN' %}更新于 {{ site.time | date: "%Y 年 %m 月" }}{% else %}Last updated {{ site.time | date: "%b %Y" }}{% endif %}
 </footer>

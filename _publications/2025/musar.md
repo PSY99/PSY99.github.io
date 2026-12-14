@@ -4,6 +4,7 @@ date:           2025-11-03 00:01:00 +0800
 selected:       true
 pub:            "The 28th International Symposium on Research in Attacks, Intrusions and Defenses (RAID 2025)"
 venue:          "RAID '25"
+ranking:        "CCF-B"
 pub_date:       "2025"
 
 abstract: >-

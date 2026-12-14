@@ -4,6 +4,8 @@ date:           2025-10-25 00:01:00 +0800
 selected:       true
 pub:            "Knowledge-Based Systems"
 venue:          "KBS"
+ranking:        "CAS Tier 1, Computer Science"
+ranking_zh:     "中科院计算机科学大类一区"
 pub_date:       "2025"
 
 abstract: >-

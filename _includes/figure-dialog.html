@@ -1,0 +1,14 @@
+<dialog id="figure-lightbox" class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-panel">
+        <div class="lightbox-header">
+            <p id="lightbox-title" class="lightbox-title"></p>
+            <button type="button" class="lightbox-close" data-lightbox-close aria-label="{% if page.lang == 'zh-CN' %}关闭预览{% else %}Close preview{% endif %}">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <a class="lightbox-body" target="_blank" rel="noopener noreferrer">
+            <img id="lightbox-image" alt="">
+            <span>{% if page.lang == 'zh-CN' %}查看原图{% else %}Open full image{% endif %} ↗</span>
+        </a>
+    </div>
+</dialog>

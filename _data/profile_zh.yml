@@ -1,6 +1,5 @@
 primary_name: "罗子安"
 secondary_name: "Zian Luo"
-navbar_name: "罗子安"
 
 positions:
   - name: 西安交通大学 博士研究生
@@ -8,14 +7,8 @@ positions:
   - name: 香港大学 研究助理
     logo: /assets/images/badges/hku.png
 
-research_interests:
-  - 安全日志分析
-  - 多源日志关联
-  - 安全事件提取
-  - 自动化漏洞挖掘
-
 short_bio: >-
-  <p>我是罗子安，目前是西安交通大学博士四年级研究生，在 MOE KLINNS 实验室开展研究，导师为 <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Yang Liu 教授</a> 和 <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Ting Liu 教授</a>。我于 2023 年获得西安交通大学自动化专业学士学位。自 2026 年 8 月起，我同时在香港大学担任研究助理，由 <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Hao Chen 教授</a> 指导。</p>
+  <p>我是罗子安，目前是西安交通大学博士四年级研究生，在 MOE KLINNS 实验室开展研究，导师为 <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Yang Liu 教授</a> 和 <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Ting Liu 教授</a>。我于 2023 年获得西安交通大学自动化专业学士学位和经济学辅修学士学位。自 2026 年 8 月起，我同时在香港大学担任研究助理，由 <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Hao Chen 教授</a> 指导。</p>
   <p>我的研究聚焦于日志分析与漏洞发现，目前主要探索多源日志关联、安全事件提取与自动化漏洞挖掘。</p>
 
 education:
@@ -27,6 +20,9 @@ education:
     logo: /assets/images/badges/xjtu.png
     position: 自动化专业学士
     date: "2019.09 – 2023.07"
+  - name: 西安交通大学
+    position: 经济学辅修学士学位
+    date: "2021.09 – 2023.07"
 
 experience:
   - name: 香港大学
@@ -34,13 +30,38 @@ experience:
     position: 研究助理
     date: "2026.08 – 至今"
 
+services:
+  - Computers & Security 审稿人
+  - USENIX Security 和 IEEE Internet of Things Journal（IoT-J）子审稿人
+
+news:
+  - date: "2026.11"
+    icon: 🚀
+    paper: copilot-or-culprit
+    text: 我们在 arXiv 上发布了预印本
+    suffix: 。
+  - date: "2026.10"
+    icon: 🎉
+    text: 获西安交通大学校级特等学业奖学金，并获评西安交通大学优秀研究生。
+  - date: "2026.08"
+    icon: 🎓
+    text: 加入香港大学，担任研究助理，由 Hao Chen 教授指导。
+  - date: "2025.11"
+    icon: 📝
+    paper: musar
+    text: 论文
+    label: MuSAR
+    suffix: 发表于 RAID 2025。
+
 awards:
   - name: 校级特等学业奖学金（西安交通大学）
     date: "2026"
     highlight: true
+  - name: 西安交通大学优秀研究生
+    date: "2026"
   - name: 第十八届全国大学生软件创新大赛二等奖
     date: "2025"
-  - name: 西安交通大学优秀研究生干部
+  - name: 西安交通大学优秀毕业生干部
     date: "2023"
   - name: 第二十届中国研究生数学建模竞赛二等奖
     date: "2023"

@@ -1,36 +1,44 @@
 {% assign all_pubs = site.publications | sort: "date" | reverse %}
 {% assign pubs_by_year = all_pubs | group_by_exp: "item", "item.date | date: '%Y'" %}
+{% assign author_names = all_pubs | map: "authors" | join: "" %}
+{% assign publications_url = '/publications.html' %}
+{% if page.lang == 'zh-CN' %}{% assign publications_url = '/zh/publications.html' %}{% endif %}
 
-<section class="pubs-page-header">
-    <div class="pubs-page-top">
-        <div>
-            <h1 class="page-title">{{ page.title }}</h1>
-            <p class="page-subtitle">
-                {% if page.lang == 'zh-CN' %}
-                共 {{ all_pubs | size }} 篇学术论文，点击架构图可放大查看细节。
-                {% else %}
-                {{ all_pubs | size }} peer-reviewed papers on log analysis, alert triage, and attack reconstruction. Click any figure to zoom.
-                {% endif %}
-            </p>
-        </div>
-        <nav class="year-pills" aria-label="{% if page.lang == 'zh-CN' %}按年份跳转{% else %}Jump to year{% endif %}">
-            {% for year in pubs_by_year %}
-            <a class="year-pill" href="#year-{{ year.name }}">{{ year.name }}</a>
-            {% endfor %}
-        </nav>
-    </div>
-</section>
-
-{% for year in pubs_by_year %}
-<section class="content-section pub-year-section" id="year-{{ year.name }}" aria-labelledby="heading-year-{{ year.name }}">
-    <div class="section-header">
-        <h2 id="heading-year-{{ year.name }}" class="section-heading year-heading">{{ year.name }}</h2>
-        <span class="year-count">{% if page.lang == 'zh-CN' %}{{ year.items | size }} 篇{% else %}{{ year.items | size }} papers{% endif %}</span>
-    </div>
-    <div class="pub-list">
-        {% for item in year.items %}
-            {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last %}
+<section class="publications" aria-labelledby="publications">
+    {% if page.profile_page %}
+    <h2 class="section-heading" id="publications">
+        <span aria-hidden="true">📝</span> {% if page.lang == 'zh-CN' %}论文发表{% else %}Publications{% endif %}
+        <a class="pub-all" href="{{ publications_url | relative_url }}">{% if page.lang == 'zh-CN' %}全部论文{% else %}All publications{% endif %} <span aria-hidden="true">→</span></a>
+    </h2>
+    {% else %}
+    <h1 id="publications"><span aria-hidden="true">📝</span> {{ page.title | escape }}</h1>
+    <nav class="pub-years" aria-label="{% if page.lang == 'zh-CN' %}按年份跳转{% else %}Jump to year{% endif %}">
+        {% for year in pubs_by_year %}
+        <a href="#year-{{ year.name }}">{{ year.name }}</a>
         {% endfor %}
-    </div>
+    </nav>
+    {% endif %}
+
+    {% if author_names contains '*' or author_names contains '#' %}
+    <p class="pub-legend">
+        {% if author_names contains '*' %}<span><sup>*</sup> {% if page.lang == 'zh-CN' %}共同贡献{% else %}Equal contribution{% endif %}</span>{% endif %}
+        {% if author_names contains '#' %}<span><sup>#</sup> {% if page.lang == 'zh-CN' %}通讯作者{% else %}Corresponding author{% endif %}</span>{% endif %}
+    </p>
+    {% endif %}
+
+    {% for year in pubs_by_year %}
+        {% if page.profile_page %}
+        <h3 class="pub-year" id="year-{{ year.name }}">{{ year.name }}</h3>
+        <ul class="pub-citations">
+            {% for paper in year.items %}
+            <li>{% include widgets/publication_item.html item=paper %}</li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <h2 class="pub-year" id="year-{{ year.name }}">{{ year.name }}</h2>
+        {% for paper in year.items %}
+            {% include widgets/publication_item.html item=paper %}
+        {% endfor %}
+        {% endif %}
+    {% endfor %}
 </section>
-{% endfor %}

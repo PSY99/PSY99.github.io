@@ -1,0 +1,118 @@
+.publications {
+  .section-heading {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: .35em;
+  }
+
+  .pub-all {
+    margin-left: auto;
+    white-space: nowrap;
+    font-size: .7em;
+    font-weight: normal;
+  }
+
+  .pub-years,
+  .pub-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25em 1em;
+  }
+
+  .pub-legend {
+    margin: .5em 0;
+    font-size: .9em;
+  }
+
+  .author-self,
+  .pub-resource {
+    white-space: nowrap;
+  }
+
+  .pub-resource {
+    margin-right: .2em;
+  }
+
+  .paper-box-image {
+    min-width: 0;
+  }
+
+  .pub-figure-btn {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    cursor: zoom-in;
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    // Leave the diagram itself unobstructed.
+    .badge {
+      position: relative;
+      display: inline-block;
+      margin: 0 0 .4em -.5em;
+    }
+  }
+
+  .paper-box-text {
+    h3 {
+      margin-top: 0;
+      line-height: 1.4;
+    }
+
+    p {
+      margin-bottom: .55em;
+    }
+
+    &:only-child {
+      padding-left: 0;
+      max-width: 100%;
+    }
+  }
+
+  .pub-abstract {
+    display: inline-block;
+
+    summary {
+      width: fit-content;
+      cursor: pointer;
+      color: $link-color;
+    }
+
+    &[open] {
+      display: block;
+      margin-top: .5em;
+    }
+
+    p {
+      margin: .5em 0 0;
+      font-size: .94em;
+    }
+  }
+
+  .paper-box:has(.pub-abstract[open]) {
+    align-items: flex-start;
+  }
+
+  @media (max-width: 767px) {
+    .pub-citations {
+      padding-inline-start: 1.25em;
+    }
+
+    .paper-box-image {
+      max-width: 100%;
+      justify-content: center;
+      margin-bottom: 1em;
+      order: 0;
+    }
+
+    .paper-box-text {
+      padding-left: 0;
+      max-width: 100%;
+    }
+  }
+}

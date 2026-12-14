@@ -20,7 +20,13 @@ description: "Zian Luo (罗子安), Ph.D. student at Xi'an Jiaotong University a
 
 # Build settings
 markdown: kramdown
+sass:
+  sass_dir: _sass
+  style: compressed
 exclude:
+  - assets/fonts/inter-latin-*.woff2
+  - assets/fonts/newsreader-latin-*.woff2
+  - assets/fonts/README.md
   - scripts
   - Gemfile
   - Gemfile.lock
