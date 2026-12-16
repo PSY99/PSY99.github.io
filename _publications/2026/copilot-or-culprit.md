@@ -15,7 +15,7 @@ authors:
   - Hao Chen
 links:
   Paper: https://arxiv.org/abs/2611.25605
-  PDF: https://arxiv.org/pdf/2611.25605
+  Code: https://github.com/Norrrrrrr-lyn/AI-bug-report
 summary: >-
   We examined 120,918 bug reports across 101 open-source projects to understand how developers and maintainers use AI. Reports were more likely to be confirmed when AI helped reproduce or diagnose a problem. Using AI to write the report alone showed no such association.
 summary_zh: >-

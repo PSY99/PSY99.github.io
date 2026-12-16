@@ -224,10 +224,23 @@ body :focus-visible, .greedy-nav button:focus-visible {
 
   .appointments em { margin-right: .65em; }
 
+  .award {
+    display: flex;
+    gap: .85em;
+    em { white-space: nowrap; }
+  }
+
+  .award-detail {
+    font-size: .92em;
+    color: #606971;
+    text-wrap: pretty;
+  }
+
   @media (max-width: 620px) {
     > ul { padding-inline-start: 1.25em; }
     .appointments em { display: block; }
     .appointments li, .awards li { text-wrap: pretty; }
+    .award > div { text-wrap: balance; }
   }
 }
 

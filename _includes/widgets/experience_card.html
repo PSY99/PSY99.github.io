@@ -29,7 +29,15 @@
 <h2 class="section-heading" id="awards"><span aria-hidden="true">🎖️</span> {% if page.lang == 'zh-CN' %}荣誉与奖励{% else %}Honors and Awards{% endif %}</h2>
 <ul class="awards">
   {% for item in profile.awards %}
-  <li><em>{{ item.date }}</em> &nbsp; {% if item.highlight %}<strong>{{ item.name }}</strong>{% else %}{{ item.name }}{% endif %}</li>
+  <li>
+    <div class="award">
+      <em>{{ item.date }}</em>
+      <div>
+        {% if item.highlight %}<strong>{{ item.name | escape }}</strong>{% else %}{{ item.name | escape }}{% endif %}
+        {% if item.detail %}<div class="award-detail">{{ item.detail | escape }}</div>{% endif %}
+      </div>
+    </div>
+  </li>
   {% endfor %}
 </ul>
 {% endif %}
