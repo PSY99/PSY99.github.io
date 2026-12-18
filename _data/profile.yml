@@ -14,7 +14,7 @@ orcid: 0009-0003-5057-7764
 
 short_bio: >-
   <p>
-    I'm Zian Luo, a fourth-year Ph.D. student in the MOE KLINNS Lab at Xi'an Jiaotong University, advised by <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Prof. Yang Liu</a> and <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Prof. Ting Liu</a>. I earned my B.S. in Automation with a minor in Economics at Xi'an Jiaotong University in 2023. Since August 2026, I have also been a research assistant at The University of Hong Kong, advised by <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a>.
+    I'm Zian Luo, a fourth-year Ph.D. student in the MOE KLINNS Lab at Xi'an Jiaotong University, advised by <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Prof. Yang Liu</a> and <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Prof. Ting Liu</a>. In 2023, I earned a Bachelor of Engineering in Automation and a Bachelor of Economics in Financial Engineering at Xi'an Jiaotong University. Since August 2026, I have also been a research assistant at The University of Hong Kong, advised by <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a>.
   </p>
   <p>
     My research focuses on log analysis and vulnerability discovery, with an emphasis on multi-source log correlation, security event extraction, and automated vulnerability mining.
@@ -30,10 +30,10 @@ education:
   date: Sep 2023 – Present
 - name: Xi'an Jiaotong University
   logo: /assets/images/badges/xjtu.png
-  position: B.S. in Automation
+  position: Bachelor of Engineering in Automation
   date: Sep 2019 – Jul 2023
 - name: Xi'an Jiaotong University
-  position: Bachelor's Degree in Economics (Minor)
+  position: Bachelor of Economics in Financial Engineering (Minor)
   date: Sep 2021 – Jul 2023
 
 experience:

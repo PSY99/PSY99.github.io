@@ -8,7 +8,7 @@ positions:
     logo: /assets/images/badges/hku.png
 
 short_bio: >-
-  <p>我是罗子安，目前是西安交通大学博士四年级研究生，在 MOE KLINNS 实验室开展研究，导师为 <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Yang Liu 教授</a> 和 <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Ting Liu 教授</a>。我于 2023 年获得西安交通大学自动化专业学士学位和经济学辅修学士学位。自 2026 年 8 月起，我同时在香港大学担任研究助理，由 <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Hao Chen 教授</a> 指导。</p>
+  <p>我是罗子安，目前是西安交通大学博士四年级研究生，在 MOE KLINNS 实验室开展研究，导师为 <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Yang Liu 教授</a> 和 <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Ting Liu 教授</a>。我于 2023 年在西安交通大学获得自动化专业工学学士学位和金融工程专业经济学学士学位（辅修）。自 2026 年 8 月起，我同时在香港大学担任研究助理，由 <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Hao Chen 教授</a> 指导。</p>
   <p>我的研究聚焦于日志分析与漏洞发现，目前主要探索多源日志关联、安全事件提取与自动化漏洞挖掘。</p>
 
 education:
@@ -18,10 +18,10 @@ education:
     date: "2023.09 – 至今"
   - name: 西安交通大学
     logo: /assets/images/badges/xjtu.png
-    position: 自动化专业学士
+    position: 自动化专业工学学士学位
     date: "2019.09 – 2023.07"
   - name: 西安交通大学
-    position: 经济学辅修学士学位
+    position: 金融工程专业经济学学士学位（辅修）
     date: "2021.09 – 2023.07"
 
 experience:
