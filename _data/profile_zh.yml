@@ -35,6 +35,11 @@ services:
   - USENIX Security 和 IEEE Internet of Things Journal（IoT-J）子审稿人
 
 news:
+  - date: "2026.12"
+    icon: 🚀
+    paper: caplift
+    text: 我们在 arXiv 上发布了预印本
+    suffix: 。
   - date: "2026.11"
     icon: 🚀
     paper: copilot-or-culprit

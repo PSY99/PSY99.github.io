@@ -47,6 +47,11 @@ services:
 - Sub-reviewer for USENIX Security and IEEE Internet of Things Journal (IoT-J)
 
 news:
+- date: "2026.12"
+  icon: 🚀
+  paper: caplift
+  text: We released our preprint
+  suffix: on arXiv.
 - date: "2026.11"
   icon: 🚀
   paper: copilot-or-culprit
