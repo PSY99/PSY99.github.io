@@ -1,14 +1,16 @@
 {% assign all_pubs = site.publications | sort: "date" | reverse %}
 {% assign pubs_by_year = all_pubs | group_by_exp: "item", "item.date | date: '%Y'" %}
 {% assign author_names = all_pubs | map: "authors" | join: "" %}
-{% assign publications_url = '/publications.html' %}
-{% if page.lang == 'zh-CN' %}{% assign publications_url = '/zh/publications.html' %}{% endif %}
 
 <section class="publications" aria-labelledby="publications">
     {% if page.profile_page %}
     <h2 class="section-heading" id="publications">
         <span aria-hidden="true">📝</span> {% if page.lang == 'zh-CN' %}论文发表{% else %}Publications{% endif %}
+        {% if site.show_all_publications_link %}
+        {% assign publications_url = '/publications.html' %}
+        {% if page.lang == 'zh-CN' %}{% assign publications_url = '/zh/publications.html' %}{% endif %}
         <a class="pub-all" href="{{ publications_url | relative_url }}">{% if page.lang == 'zh-CN' %}全部论文{% else %}All publications{% endif %} <span aria-hidden="true">→</span></a>
+        {% endif %}
     </h2>
     {% else %}
     <h1 id="publications"><span aria-hidden="true">📝</span> {{ page.title | escape }}</h1>

@@ -16,6 +16,7 @@
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://psy99.github.io"
 title: "Zian Luo (罗子安)"
+show_all_publications_link: false
 description: "Zian Luo (罗子安), Ph.D. student at Xi'an Jiaotong University and Research Assistant at the University of Hong Kong. Research in log analysis, security event analysis, and vulnerability discovery."
 
 # Build settings
