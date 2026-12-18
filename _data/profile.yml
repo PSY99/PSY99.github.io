@@ -14,10 +14,13 @@ orcid: 0009-0003-5057-7764
 
 short_bio: >-
   <p>
-    I'm Zian Luo, a fourth-year Ph.D. student in the MOE KLINNS Lab at Xi'an Jiaotong University, advised by <a href="https://gr.xjtu.edu.cn/en/web/yangliu/home_en" target="_blank" rel="noopener noreferrer">Prof. Yang Liu</a> and <a href="https://gr.xjtu.edu.cn/en/web/tingliu/home" target="_blank" rel="noopener noreferrer">Prof. Ting Liu</a>. In 2023, I earned a Bachelor of Engineering in Automation and a Bachelor of Economics in Financial Engineering at Xi'an Jiaotong University. Since August 2026, I have also been a research assistant at The University of Hong Kong, advised by <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a>.
+    I'm Zian Luo, a fourth-year Ph.D. student at Xi'an Jiaotong University (XJTU). My advisors are <a href="https://faculty.xjtu.edu.cn/yangliu/zh_CN/zhym/1013939/list/index.htm" target="_blank" rel="noopener noreferrer">Associate Professor Yang Liu</a> and <a href="https://faculty.xjtu.edu.cn/tingliu/zh_CN/zhym/984471/list/index.htm" target="_blank" rel="noopener noreferrer">Professor Ting Liu</a>. Since August 2026, I have also been a research assistant at the University of Hong Kong under the supervision of <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Professor Hao Chen</a>.
   </p>
   <p>
-    My research focuses on log analysis and vulnerability discovery, with an emphasis on multi-source log correlation, security event extraction, and automated vulnerability mining.
+    My research focuses on security log analysis and automated vulnerability discovery. I study how to correlate logs from different sources and extract security events.
+  </p>
+  <p>
+    In 2023, I earned a Bachelor of Engineering in Automation and a Bachelor of Economics in Financial Engineering (Minor) from XJTU.
   </p>
 
 portrait_url: /assets/images/photos/zian-luo.jpg
@@ -26,7 +29,7 @@ education:
 - name: Xi'an Jiaotong University
   logo: /assets/images/badges/xjtu.png
   position: >-
-    MOE KLINNS Lab · Ph.D. Student
+    Ph.D. Student, Ministry of Education Key Lab for Intelligent Networks and Network Security
   date: Sep 2023 – Present
 - name: Xi'an Jiaotong University
   logo: /assets/images/badges/xjtu.png
@@ -44,7 +47,7 @@ experience:
 
 services:
 - Reviewer for Computers & Security
-- Sub-reviewer for USENIX Security and IEEE Internet of Things Journal (IoT-J)
+- Sub-reviewer for the USENIX Security Symposium and IEEE Internet of Things Journal (IoT-J)
 
 news:
 - date: "2026.12"
@@ -62,13 +65,12 @@ news:
   text: I received the Special Academic Scholarship and was named an Outstanding Postgraduate Student at Xi'an Jiaotong University.
 - date: "2026.08"
   icon: 🎓
-  text: I joined The University of Hong Kong as a research assistant under Prof. Hao Chen.
-- date: "2025.11"
+  text: I joined the University of Hong Kong as a research assistant working with Professor Hao Chen.
+- date: "2025.10"
   icon: 📝
   paper: musar
   text: Our paper
-  label: MuSAR
-  suffix: appeared in the proceedings of RAID 2025.
+  suffix: was published in the proceedings of RAID 2025.
 
 awards:
 - name: Special Academic Scholarship, Xi'an Jiaotong University

@@ -1,6 +1,6 @@
 ---
-title:          "HyperLAC: Hypergraph-based Large-scale Alert Classification with Spatial-temporal Context Enhancement"
-date:           2025-10-25 00:01:00 +0800
+title:          "HyperLAC: Hypergraph-based Large-scale Alert Classification with spatial-temporal context enhancement"
+date:           2025-11-25 00:00:00 +0800
 selected:       true
 pub:            "Knowledge-Based Systems"
 venue:          "KBS"

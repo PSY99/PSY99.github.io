@@ -1,6 +1,6 @@
 ---
 title:          "Active-Passive-Combined Anomaly Detection in Electricity-Carbon Blockchain Trading System Under Limited Bandwidth"
-date:           2024-11-28 00:01:00 +0800
+date:           2024-10-18 00:00:00 +0800
 selected:       true
 pub:            "2024 International Conference on Networking, Sensing and Control (ICNSC)"
 venue:          "ICNSC '24"

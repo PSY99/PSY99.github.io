@@ -215,11 +215,15 @@ body :focus-visible, .greedy-nav button:focus-visible {
     border-bottom: 1px solid $border-color;
   }
 
-  .news {
+  .news-item {
+    display: grid;
+    grid-template-columns: max-content 1.25em minmax(0, 1fr);
+    column-gap: .55em;
+    text-wrap: pretty;
     em { font-variant-numeric: tabular-nums; }
-    span { margin: 0 .25em; }
   }
 
+  > p { text-wrap: pretty; }
   > p a { white-space: nowrap; }
 
   .appointments em { margin-right: .65em; }
@@ -238,6 +242,10 @@ body :focus-visible, .greedy-nav button:focus-visible {
 
   @media (max-width: 620px) {
     > ul { padding-inline-start: 1.25em; }
+    .news-item {
+      display: block;
+      span[aria-hidden] { margin: 0 .25em; }
+    }
     .appointments em { display: block; }
     .appointments li, .awards li { text-wrap: pretty; }
     .award > div { text-wrap: balance; }

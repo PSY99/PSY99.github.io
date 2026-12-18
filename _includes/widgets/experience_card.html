@@ -17,7 +17,7 @@
 {% endif %}
 
 {% if profile.services.size > 0 %}
-<h2 class="section-heading" id="services"><span aria-hidden="true">💻</span> {% if page.lang == 'zh-CN' %}教学与学术服务{% else %}Teaching and Academic Services{% endif %}</h2>
+<h2 class="section-heading" id="services"><span aria-hidden="true">💻</span> {% if page.lang == 'zh-CN' %}学术服务{% else %}Academic Service{% endif %}</h2>
 <ul>
   {% for service in profile.services %}
   <li>{{ service | escape }}</li>
