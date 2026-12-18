@@ -14,7 +14,8 @@ orcid: 0009-0003-5057-7764
 
 short_bio: >-
   <p>
-    I'm Zian Luo, a fourth-year Ph.D. student at Xi'an Jiaotong University (XJTU). My advisors are <a href="https://faculty.xjtu.edu.cn/yangliu/zh_CN/zhym/1013939/list/index.htm" target="_blank" rel="noopener noreferrer">Prof. Yang Liu</a> and <a href="https://faculty.xjtu.edu.cn/tingliu/zh_CN/zhym/984471/list/index.htm" target="_blank" rel="noopener noreferrer">Prof. Ting Liu</a>. Since August 2026, I have also been a research assistant at the University of Hong Kong under the supervision of <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a>.
+    I'm Zian Luo, a fourth-year Ph.D. student at Xi'an Jiaotong University (XJTU). My advisors are <a href="https://faculty.xjtu.edu.cn/yangliu/zh_CN/zhym/1013939/list/index.htm" target="_blank" rel="noopener noreferrer">Prof. Yang Liu</a> and <a href="https://faculty.xjtu.edu.cn/tingliu/zh_CN/zhym/984471/list/index.htm" target="_blank" rel="noopener noreferrer">Prof. Ting Liu</a>.
+    As a <a href="https://sec.hku.hk/people/#visiting-students" target="_blank" rel="noopener noreferrer">visiting student</a> at the University of Hong Kong, I work with <a href="https://sec.hku.hk/people/" target="_blank" rel="noopener noreferrer">Prof. Hao Chen</a> in the JC STEM Lab of Intelligent Cybersecurity.
   </p>
   <p>
     My research focuses on security log analysis and automated vulnerability discovery. I study how to correlate logs from different sources and extract security events.
@@ -65,7 +66,7 @@ news:
   text: I received the Special Academic Scholarship and was named an Outstanding Postgraduate Student at Xi'an Jiaotong University.
 - date: "2026.08"
   icon: 🎓
-  text: I joined the University of Hong Kong as a research assistant working with Prof. Hao Chen.
+  text: I joined Prof. Hao Chen’s group at the University of Hong Kong as a research assistant.
 - date: "2025.10"
   icon: 📝
   paper: musar

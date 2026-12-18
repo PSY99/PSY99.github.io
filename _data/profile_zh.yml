@@ -8,7 +8,7 @@ positions:
     logo: /assets/images/badges/hku.png
 
 short_bio: >-
-  <p>我是罗子安，西安交通大学博士四年级学生，师从<a href="https://gr.xjtu.edu.cn/yangliu/zh_CN/index.htm" target="_blank" rel="noopener noreferrer">刘杨副教授</a>和<a href="https://gr.xjtu.edu.cn/tingliu/zh_CN/index.htm" target="_blank" rel="noopener noreferrer">刘烃教授</a>。自 2026 年 8 月起，我在香港大学担任研究助理，由 <a href="https://haochen.org/" target="_blank" rel="noopener noreferrer">Hao Chen 教授</a>指导。</p>
+  <p>我是罗子安，西安交通大学博士四年级学生，师从<a href="https://gr.xjtu.edu.cn/yangliu/zh_CN/index.htm" target="_blank" rel="noopener noreferrer">刘杨副教授</a>和<a href="https://gr.xjtu.edu.cn/tingliu/zh_CN/index.htm" target="_blank" rel="noopener noreferrer">刘烃教授</a>。我目前是香港大学 <span lang="en">JC STEM Lab of Intelligent Cybersecurity</span> 的<a href="https://sec.hku.hk/people/#visiting-students" target="_blank" rel="noopener noreferrer">访问学生</a>，在 <a href="https://sec.hku.hk/people/" target="_blank" rel="noopener noreferrer">Hao Chen 教授</a>指导下开展研究。</p>
   <p>我的研究方向包括安全日志分析和自动化漏洞挖掘，重点关注多源日志关联和安全事件提取。</p>
   <p>我于 2023 年在西安交通大学获得自动化专业工学学士学位和金融工程专业经济学学士学位（辅修）。</p>
 
@@ -51,7 +51,7 @@ news:
     text: 获西安交通大学特等学业奖学金，并获评西安交通大学优秀研究生。
   - date: "2026.08"
     icon: 🎓
-    text: 加入香港大学，担任研究助理，由 Hao Chen 教授指导。
+    text: 加入香港大学 Hao Chen 教授课题组，担任研究助理。
   - date: "2025.10"
     icon: 📝
     paper: musar
