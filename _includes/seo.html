@@ -1,6 +1,10 @@
 {% assign seo_description = page.description | default: site.description %}
 {% assign canonical_url = page.url | replace: 'index.html', '' | absolute_url %}
+{% if page.profile_page %}
+<title>{{ site.data.profile.primary_name | escape }}</title>
+{% else %}
 <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
+{% endif %}
 <meta name="description" content="{{ seo_description | escape }}">
 <link rel="canonical" href="{{ canonical_url }}">
 {% if page.alternate_en and page.alternate_zh %}
